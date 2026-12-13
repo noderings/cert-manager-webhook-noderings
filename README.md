@@ -170,6 +170,12 @@ fixes there should land in both repositories.
   DNS records for your Ingresses and Services in the same zones.
 - [Go SDK](https://github.com/noderings/noderings-go): official Go client for the NodeRings API.
 
+## Links
+
+- Website: [noderings.com](https://noderings.com)
+- Docs: [docs.noderings.com](https://docs.noderings.com)
+- Guide: [noderings.com/blog/kubernetes-dns-tls](https://noderings.com/blog/kubernetes-dns-tls)
+
 ## License
 
 [Apache-2.0](LICENSE)
